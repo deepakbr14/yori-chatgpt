@@ -14,7 +14,7 @@ You need a Yori account. **[Request access](https://yori-prod-e70c6.web.app/acce
 
 ## Already have Yori? Update it here
 
-1. Download **Yori_Plugin_1.1.49.zip** from [the latest release](https://github.com/deepakbr14/yori-chatgpt/releases/latest). Leave it zipped.
+1. Download **Yori_Plugin_1.1.50.zip** from [the latest release](https://github.com/deepakbr14/yori-chatgpt/releases/latest). Leave it zipped.
 2. In ChatGPT, select **Plugins** on the left.
 3. Click **Personal**.
 4. Choose your **Yori** plugin.
@@ -46,7 +46,7 @@ If your screen instead has **Settings → Apps → Create**, use that form and i
 
 ### 2. Add Yori's instructions
 
-1. Download **Yori_Plugin_1.1.49.zip** from [the latest GitHub release](https://github.com/deepakbr14/yori-chatgpt/releases/latest).
+1. Download **Yori_Plugin_1.1.50.zip** from [the latest GitHub release](https://github.com/deepakbr14/yori-chatgpt/releases/latest).
 2. Return to **Plugins → Personal → Created by you** in ChatGPT.
 3. Open the **Yori** connection you just created and click **Edit Plugin**.
 4. In the editing conversation that opens, attach the ZIP.
@@ -94,3 +94,5 @@ Yori sends your messages and supplied material to the authenticated Yori service
 - [Yori Lite for Claude](https://github.com/deepakbr14/yori-lite-claude)
 
 Self keeps only its current statements, cached for speed. It does not keep numbered revisions or offer history/restore.
+
+Personal Cortex deletion respects host authorization and confirmation. A signed preservation preview is not permission to bypass a host safety check.
