@@ -1,12 +1,18 @@
 # Yori 10 Programs Contract
 
-Status: authoritative, host-independent Programs platform contract. Canonical source: backend/contracts/programs_contract.md. Identical copies ship in the ChatGPT and Claude plugins.
+Status: authoritative, host-independent Programs platform contract. Canonical source: backend/contracts/programs_contract.md. The current copy ships in the ChatGPT plugin; the Claude package is no longer maintained.
 
 ## Independent application platform
 
 Yori Programs are the primary application system: focused tools, games, visualizations, calculators, trackers and small shared applications hosted by Yori on Firebase. The AI host supplies reasoning and MCP calls; the same backend and separate Viewer execute Programs.
 
 One creator owns canonical HTML and metadata at a permanent opaque program_id. Titles, slugs and version labels are editable metadata, never identity. Revisions preserve the ID, existing state keys and working behavior. A fork uses a new ID and copies authorized source and suitable metadata, never another Program's local state, shared application records, identities, observations, queued actions, receipts or Cortex meaning.
+
+## Metadata editing without publishing
+
+Use update_program_settings with optional title (1–120 characters), description (0–500; empty clears it), slug (1–63 lowercase letters, digits or hyphens, starting with a letter or digit), and category (1–60). Omitted fields remain unchanged. Read the exact Program first and provide its settings_revision as expected_settings_revision and a unique request_id. Reuse the identical request and ID only for an uncertain retry. Only the creator can edit metadata; stale revisions and conflicting reused IDs fail safely.
+
+This works identically for single-file and bundled Programs. No source publication is needed. The permanent program_id, application files, source hash, browser state, shared records, player identities and permissions remain unchanged. Public links use program_id and continue working after a slug change. Slugs are friendly metadata, not identity. Viewer → Programs → Edit details uses the same settings operation; the refreshed catalog displays the saved metadata. Do not republish source merely to rename a Program.
 
 ## Visibility and access
 
