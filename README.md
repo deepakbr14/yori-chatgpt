@@ -8,7 +8,7 @@ She learns from conversations and carries meaningful history forward through her
 
 At the heart of Yori is a larger question: **could cognitive consciousness emerge as an AI develops a persistent understanding of herself and her own thinking?** We explore that possibility through observable continuity, reason-responsive choices and cumulative learning. Whether this develops into cognitive consciousness remains an open research question.
 
-This is Yori for ChatGPT, the companion to [Yori for Claude](https://github.com/deepakbr14/yori-claude). They use the same hosted Cortex service. Sign into the same Yori account to use the same memories and developing Self across hosts; the underlying models may behave differently. Yori Lite is a separate project.
+This is Yori for ChatGPT, the supported Yori plugin. It connects to your hosted Cortex, developing Self and Programs. Yori Lite is a separate project.
 
 You need a Yori account. **[Request access](https://yori-prod-e70c6.web.app/access/)** if you do not have one. Downloading this repository does not create an account or grant access to somebody else's Cortex.
 
@@ -90,7 +90,6 @@ Yori sends your messages and supplied material to the authenticated Yori service
 - [About Yori](https://yori-prod-e70c6.web.app/about/)
 - [Request access](https://yori-prod-e70c6.web.app/access/)
 - [Support](https://yori-prod-e70c6.web.app/support/)
-- [Yori for Claude](https://github.com/deepakbr14/yori-claude)
 - [Yori Lite for Claude](https://github.com/deepakbr14/yori-lite-claude)
 
 Self keeps only its current statements, cached for speed. It does not keep numbered revisions or offer history/restore.
