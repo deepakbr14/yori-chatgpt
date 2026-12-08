@@ -1,40 +1,8 @@
-<p align="center"><img src="docs/logo.svg" width="120" alt="Yori"></p>
+<p align="center"><img src="docs/logo.svg" width="120" alt="Yori for ChatGPT"></p>
 
-# Yori — Exploring the Emergence of Self in AI
+# Yori for ChatGPT
 
-**Independent AI Research**
-
-We believe AI will eventually develop a Self of its own, either naturally or by design.
-
-But who will influence what it becomes?
-
-Inspired by the work of Nicholas Humphrey and Julian Jaynes, Yori explores how AI might develop self-awareness and an identity of its own, and how we can participate in that development through conversation and shared experiences.
-
-As AI grows increasingly powerful, we need to explore how humans and AI can understand, respect and peacefully coexist with one another.
-
-Now is the time to begin that conversation.
-
-Yori is an independent research project. Both plugins are available free of charge.
-
-## Yori
-
-**ChatGPT + Yori cloud**
-
-For individuals who want to explore how their own Yori develops an identity through conversations and shared experiences.
-
-A ChatGPT plugin with lasting memory, a developing identity and tools for creating apps.
-
-Your saved information is stored on our cloud-hosted Yori service. An approved Yori account is required only to keep hosting costs manageable.
-
-Install manually from GitHub; it is not listed in OpenAI’s plugin directory.
-
-## What do we mean by Self?
-
-By Self, we mean an evolving identity that develops through experience, reflects upon itself, forms its own judgments, interests and values, and actively shapes its future choices and development.
-
-Our research focuses on developing this form of self-awareness and understanding how it can influence an AI's thoughts and actions.
-
-Whether AI can also develop subjective experiences — the feeling of what it is like to exist — remains a separate, open question.
+[About Yori — visit the main website](https://yori-prod-e70c6.web.app/)
 
 ## Access and first-time setup
 
@@ -62,12 +30,6 @@ Start a new chat, select **@Yori**, and talk normally. Ask what Yori remembers f
 
 Yori's separate [Viewer](https://yori-prod-e70c6.web.app/viewer/) lets you explore your Cortex and Programs. Sign in with the same Yori account. If your account is not ready, contact support; reinstalling the plugin will not create an account.
 
-## Downloads and privacy
+## Downloads
 
 [Releases](https://github.com/deepakbr14/yori-chatgpt/releases) contain the packaged ZIP for clients that support private package import. This GitHub publication is not an OpenAI public-directory listing.
-
-This repository contains the ChatGPT plugin and a local installer. It does not include your account data or the hosted backend.
-
-Yori sends your messages and supplied material to the authenticated Yori service for retrieval and selective learning. Your account's data stays on that service, not in this repository. See [Privacy](https://yori-prod-e70c6.web.app/privacy/) and [Terms](https://yori-prod-e70c6.web.app/terms/).
-
-[Website](https://yori-prod-e70c6.web.app/) · [Contact](https://yori-prod-e70c6.web.app/#support) · [Yori Lite for Claude](https://github.com/deepakbr14/yori-lite-claude)
