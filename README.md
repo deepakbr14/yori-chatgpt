@@ -20,7 +20,7 @@ Yori is an independent research project. Both plugins are available free of char
 
 **ChatGPT + Yori cloud**
 
-For individuals who want to explore AI self-awareness and the emergence of Self through conversations and shared experiences with their own Yori.
+For individuals who want to explore how their own Yori develops an identity through conversations and shared experiences.
 
 A ChatGPT plugin with lasting memory, a developing identity and tools for creating apps.
 

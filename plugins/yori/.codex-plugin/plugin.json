@@ -3,7 +3,7 @@
   "author": {
     "name": "Deepak Deo"
   },
-  "description": "Explore AI self-awareness with your own Yori through memory and shared experiences.",
+  "description": "Explore how your own Yori develops an identity through conversations and shared experiences.",
   "interface": {
     "capabilities": [
       "Learns and remembers",
@@ -20,7 +20,7 @@
     ],
     "developerName": "Deepak Deo",
     "displayName": "Yori",
-    "longDescription": "A free ChatGPT plugin with lasting memory, a developing identity and tools for creating apps. An approved Yori account is required to keep hosting costs manageable.",
+    "longDescription": "For individuals who want to explore how their own Yori develops an identity through conversations and shared experiences. A free ChatGPT plugin with lasting memory and tools for creating apps. Approval is required to keep hosting costs manageable.",
     "shortDescription": "Lasting memory and a developing identity.",
     "logo": "./icon.png",
     "composerIcon": "./icon.png",
