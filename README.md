@@ -2,7 +2,7 @@
 
 Yori is currently available as a private ChatGPT plugin.
 
-To get started, [request access on the Yori website](https://yori-prod-e70c6.web.app/).
+Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, download the latest Yori plugin from [this GitHub repository](https://github.com/deepakbr14/yori-chatgpt/releases) and install it in ChatGPT. Connect the plugin using your Yori account.
 
 ## Updating Yori
 
@@ -28,4 +28,4 @@ This helps ChatGPT use Yori across your conversations without having to manually
 
 ## Yori Viewer
 
-Visit the [Yori website](https://yori-prod-e70c6.web.app/) and open **Viewer** to explore your Cortex, its memories, and connections. Sign in using your Yori account.
+Visit the [Yori Viewer](https://yori-prod-e70c6.web.app/) to explore your Cortex and its memories and connections. Sign in using your Yori account.
