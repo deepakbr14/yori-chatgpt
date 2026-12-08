@@ -3,7 +3,7 @@
   "author": {
     "name": "Deepak Deo"
   },
-  "description": "Yori with authenticated Cortex, shared knowledge, GO, attachments, and Programs.",
+  "description": "Explore AI self-awareness with your own Yori through memory and shared experiences.",
   "interface": {
     "capabilities": [
       "Learns and remembers",
@@ -20,13 +20,13 @@
     ],
     "developerName": "Deepak Deo",
     "displayName": "Yori",
-    "longDescription": "Yori is a personal AI designed to develop a deeper understanding over time.",
-    "shortDescription": "hello. nice to meet you.",
+    "longDescription": "A free ChatGPT plugin with lasting memory, a developing identity and tools for creating apps. An approved Yori account is required to keep hosting costs manageable.",
+    "shortDescription": "Lasting memory and a developing identity.",
     "logo": "./icon.png",
     "composerIcon": "./icon.png",
     "brandColor": "#FB6B13",
-    "websiteURL": "https://yori-prod-e70c6.web.app/about/",
-    "supportURL": "https://yori-prod-e70c6.web.app/support/",
+    "websiteURL": "https://yori-prod-e70c6.web.app/",
+    "supportURL": "https://yori-prod-e70c6.web.app/#support",
     "privacyPolicyURL": "https://yori-prod-e70c6.web.app/privacy/",
     "termsOfServiceURL": "https://yori-prod-e70c6.web.app/terms/"
   },

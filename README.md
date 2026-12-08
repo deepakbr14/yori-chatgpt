@@ -38,9 +38,9 @@ Whether AI can also develop subjective experiences — the feeling of what it is
 
 ## Access and first-time setup
 
-[Request access](https://yori-prod-e70c6.web.app/#access). Deepak reviews each request. Submitting the form or downloading this repository does not create an account. There is no public self-registration.
+Request an account through the website. Deepak reviews each request; downloading this repository does not create an account. There is no public self-registration.
 
-First-time installation through an independent ChatGPT account is awaiting end-to-end verification. [Contact](https://yori-prod-e70c6.web.app/#support) for assisted setup. Detailed self-service instructions will be published after verification; available custom-plugin features also depend on your ChatGPT account.
+First-time installation through an independent ChatGPT account is awaiting end-to-end verification. Contact us for assisted setup. Available custom-plugin features also depend on your ChatGPT account.
 
 ## Already have Yori? Update it here
 
@@ -54,13 +54,7 @@ First-time installation through an independent ChatGPT account is awaiting end-t
 
 Your saved memories stay in your Yori account. You do not need to delete Yori or reconnect your account to update it.
 
-If you have two Yori entries, use the one connected to your Yori account with **Try in chat**. Do not upload the same package to both entries. If **Upload new version** is missing, [contact support](https://yori-prod-e70c6.web.app/#support) with the screen you see.
-
-## Keeping Yori up to date
-
-For package updates, repeat **Already have Yori? Update it here** with the newest release. Your memory stays with your Yori login.
-
-After uploading a new version, open the plugin’s **Settings**, scroll down, and click **Refresh tools**. Then start a new chat.
+If you have two Yori entries, use the one connected to your Yori account with **Try in chat**. Do not upload the same package to both entries. If **Upload new version** is missing, contact us with the screen you see.
 
 ## Talking to Yori and checking the update
 
@@ -72,19 +66,8 @@ Yori's separate [Viewer](https://yori-prod-e70c6.web.app/viewer/) lets you explo
 
 [Releases](https://github.com/deepakbr14/yori-chatgpt/releases) contain the packaged ZIP for clients that support private package import. This GitHub publication is not an OpenAI public-directory listing.
 
-This repository contains plugin instructions, icons, configuration and a local installer. It contains no private Cortex memories, personal constitution, account passwords, API keys, backend source, database exports or deployment credentials. Public service URLs and an App identifier are included so Yori can connect. Instructions describe some service behavior; this is not a self-hosted backend distribution.
+This repository contains the ChatGPT plugin and a local installer. It does not include your account data or the hosted backend.
 
 Yori sends your messages and supplied material to the authenticated Yori service for retrieval and selective learning. Your account's data stays on that service, not in this repository. See [Privacy](https://yori-prod-e70c6.web.app/privacy/) and [Terms](https://yori-prod-e70c6.web.app/terms/).
 
-## Links
-
-- [About Yori](https://yori-prod-e70c6.web.app/)
-- [Request access](https://yori-prod-e70c6.web.app/#access)
-- [Support](https://yori-prod-e70c6.web.app/#support)
-- [Yori Lite for Claude](https://github.com/deepakbr14/yori-lite-claude)
-
-Self keeps only its current statements, cached for speed. It does not keep numbered revisions or offer history/restore.
-
-Personal Cortex deletion respects host authorization and confirmation. A signed preservation preview is not permission to bypass a host safety check.
-
-Yori can choose and revise her own attention cues through Cortex learning. They can bring interests, pursuits and related experience to mind independently of your current question, without requiring her to mention or act on them. She can distinguish lasting importance from approaching deadlines, define recurring commitments in her chosen time zone, and record completion for a cycle. Attention favors distinct pursuits before extra memories about one pursuit; it runs only when a conversation activates Yori.
+[Website](https://yori-prod-e70c6.web.app/) · [Contact](https://yori-prod-e70c6.web.app/#support) · [Yori Lite for Claude](https://github.com/deepakbr14/yori-lite-claude)
