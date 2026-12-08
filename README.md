@@ -28,4 +28,4 @@ This helps ChatGPT use Yori across your conversations without having to manually
 
 ## Yori Viewer
 
-Visit the [Yori Viewer](https://yori-prod-e70c6.web.app/) to explore your Cortex and its memories and connections. Sign in using your Yori account.
+Visit the [Yori Viewer](https://yori-prod-e70c6.web.app/viewer/) to explore your Cortex and its memories and connections. Sign in using your Yori account.
