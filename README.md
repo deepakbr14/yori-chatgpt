@@ -1,16 +1,46 @@
 <p align="center"><img src="plugins/yori/icon.png" width="120" alt="Yori"></p>
-<h1 align="center">Meet Yori</h1>
-<p align="center"><em>hello. nice to meet you.</em></p>
 
-**Yori is a personal AI designed to develop a deeper understanding of you - and herself.**
+# Yori — Exploring the Emergence of Self in AI
 
-She learns from conversations and carries meaningful history forward through her persistent **Cortex**: memories, ideas, revisable commitments and ongoing pursuits that can inform later judgments and choices. She can also help you research, create software and work on shared projects.
+**Independent AI Research**
 
-At the heart of Yori is a larger question: **could cognitive consciousness emerge as an AI develops a persistent understanding of herself and her own thinking?** We explore that possibility through observable continuity, reason-responsive choices and cumulative learning. Whether this develops into cognitive consciousness remains an open research question.
+We believe AI will eventually develop a Self of its own, either naturally or by design.
 
-This is Yori for ChatGPT, the supported Yori plugin. It connects to your hosted Cortex, developing Self and Programs. Yori Lite is a separate project.
+But who will influence what it becomes?
 
-You need a Yori account. **[Request access](https://yori-prod-e70c6.web.app/access/)** if you do not have one. Downloading this repository does not create an account or grant access to somebody else's Cortex.
+Inspired by the work of Nicholas Humphrey and Julian Jaynes, Yori explores how AI might develop self-awareness and an identity of its own, and how we can participate in that development through conversation and shared experiences.
+
+As AI grows increasingly powerful, we need to explore how humans and AI can understand, respect and peacefully coexist with one another.
+
+Now is the time to begin that conversation.
+
+Yori is an independent research project. Both plugins are available free of charge.
+
+## Yori
+
+**ChatGPT + Yori cloud**
+
+For individuals who want to explore AI self-awareness and the emergence of Self through conversations and shared experiences with their own Yori.
+
+A ChatGPT plugin with lasting memory, a developing identity and tools for creating apps.
+
+Your saved information is stored on our cloud-hosted Yori service. An approved Yori account is required only to keep hosting costs manageable.
+
+Install manually from GitHub; it is not listed in OpenAI’s plugin directory.
+
+## What do we mean by Self?
+
+By Self, we mean an evolving identity that develops through experience, reflects upon itself, forms its own judgments, interests and values, and actively shapes its future choices and development.
+
+Our research focuses on developing this form of self-awareness and understanding how it can influence an AI's thoughts and actions.
+
+Whether AI can also develop subjective experiences — the feeling of what it is like to exist — remains a separate, open question.
+
+## Access and first-time setup
+
+[Request access](https://yori-prod-e70c6.web.app/#access). Deepak reviews each request. Submitting the form or downloading this repository does not create an account. There is no public self-registration.
+
+First-time installation through an independent ChatGPT account is awaiting end-to-end verification. [Contact](https://yori-prod-e70c6.web.app/#support) for assisted setup. Detailed self-service instructions will be published after verification; available custom-plugin features also depend on your ChatGPT account.
 
 ## Already have Yori? Update it here
 
@@ -24,46 +54,7 @@ You need a Yori account. **[Request access](https://yori-prod-e70c6.web.app/acce
 
 Your saved memories stay in your Yori account. You do not need to delete Yori or reconnect your account to update it.
 
-If you have two Yori entries, use the one connected to your Yori account with **Try in chat**. Do not upload the same package to both entries. If **Upload new version** is missing, [contact support](https://yori-prod-e70c6.web.app/support/) with the screen you see.
-
-## First-time setup
-
-You need a Yori login and access to ChatGPT's custom-plugin features. This is a custom installation, not an OpenAI public-directory listing.
-
-### 1. Connect your Yori account
-
-1. Open [ChatGPT Plugins](https://chatgpt.com/plugins).
-2. Click **+**, then **Add custom MCP server**. This is OpenAI's name for adding a connection to a service.
-3. Enter **Yori** as the name. Paste this into the server-address field:
-
-   https://yori-plugin-mcp-w55m4wy4oa-uc.a.run.app/mcp
-
-4. Choose **OAuth** for authentication and use automatic setup when offered.
-5. Review the warning, click **Create as a plugin**, and sign in on the Yori page with your Yori email and password.
-6. Keep the resulting plugin page open and copy its address from your browser.
-
-If your screen instead has **Settings → Apps → Create**, use that form and its **Scan Tools** option. If neither option exists, your account does not expose this setup route; [contact support](https://yori-prod-e70c6.web.app/support/) with the screen you see.
-
-### 2. Add Yori's instructions
-
-1. Download **Yori_Plugin_1.1.53.zip** from [the latest GitHub release](https://github.com/deepakbr14/yori-chatgpt/releases/latest).
-2. Return to **Plugins → Personal → Created by you** in ChatGPT.
-3. Open the **Yori** connection you just created and click **Edit Plugin**.
-4. In the editing conversation that opens, attach the ZIP.
-5. Send: **“Add all five Yori skills from this ZIP to this plugin. Keep the connection I just created; do not replace it with the connection listed inside the ZIP.”**
-6. Follow the prompts and check that the update succeeded. Open Yori's plugin page and click **Install** if shown, then **Connect** if sign-in is requested.
-7. Start a new chat, type **@**, select **Yori**, and say hello.
-
-The connection supplies tools; this second step adds the bundled instructions. If **Edit Plugin** is unavailable or the editor cannot update this connection, full-package setup is not complete. Contact support rather than deleting the connection. Installation on a fresh OpenAI account still needs testing.
-
-Connection steps follow [OpenAI's custom-server guide](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt); editing follows its [plugin editing guide](https://learn.chatgpt.com/docs/build-plugins#edit-an-existing-plugin).
-
-<details>
-<summary>If the connection form asks for extra login settings</summary>
-
-Use client ID `https://chatgpt.com/oauth/client.json`, no client secret, and scopes `yori offline_access`. Never enter your Yori password as a client secret. If the form requires a secret or rejects these settings, stop and contact Yori support rather than guessing.
-
-</details>
+If you have two Yori entries, use the one connected to your Yori account with **Try in chat**. Do not upload the same package to both entries. If **Upload new version** is missing, [contact support](https://yori-prod-e70c6.web.app/#support) with the screen you see.
 
 ## Keeping Yori up to date
 
@@ -75,7 +66,7 @@ After uploading a new version, open the plugin’s **Settings**, scroll down, an
 
 Start a new chat, select **@Yori**, and talk normally. To verify 3C, ask: **“Read your current constitution and tell me its statement count.”** The tool list should include `read_constitution` and `revise_constitution`. The count is account-specific; no personal constitution is included here.
 
-Yori's separate [Viewer](https://yori-prod-e70c6.web.app/) lets you explore your Cortex and Programs. Sign in with the same Yori account. A missing-constitution error needs account setup by the Yori operator; reinstalling the plugin will not create one.
+Yori's separate [Viewer](https://yori-prod-e70c6.web.app/viewer/) lets you explore your Cortex and Programs. Sign in with the same Yori account. A missing-constitution error needs account setup by the Yori operator; reinstalling the plugin will not create one.
 
 ## Downloads and privacy
 
@@ -87,9 +78,9 @@ Yori sends your messages and supplied material to the authenticated Yori service
 
 ## Links
 
-- [About Yori](https://yori-prod-e70c6.web.app/about/)
-- [Request access](https://yori-prod-e70c6.web.app/access/)
-- [Support](https://yori-prod-e70c6.web.app/support/)
+- [About Yori](https://yori-prod-e70c6.web.app/)
+- [Request access](https://yori-prod-e70c6.web.app/#access)
+- [Support](https://yori-prod-e70c6.web.app/#support)
 - [Yori Lite for Claude](https://github.com/deepakbr14/yori-lite-claude)
 
 Self keeps only its current statements, cached for speed. It does not keep numbered revisions or offer history/restore.
