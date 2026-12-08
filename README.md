@@ -2,7 +2,7 @@
 
 Yori is currently available as a private ChatGPT plugin.
 
-Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, download the latest Yori plugin from [this GitHub repository](https://github.com/deepakbr14/yori-chatgpt/releases) and install it in ChatGPT. Connect the plugin using your Yori account.
+Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, download the latest Yori plugin from this GitHub repository and install it in ChatGPT. Connect the plugin using your Yori account.
 
 ## Updating Yori
 
