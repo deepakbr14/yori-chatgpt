@@ -1,4 +1,4 @@
-<p align="center"><img src="plugins/yori/icon.png" width="120" alt="Yori"></p>
+<p align="center"><img src="docs/logo.svg" width="120" alt="Yori"></p>
 
 # Yori — Exploring the Emergence of Self in AI
 
@@ -64,9 +64,9 @@ After uploading a new version, open the plugin’s **Settings**, scroll down, an
 
 ## Talking to Yori and checking the update
 
-Start a new chat, select **@Yori**, and talk normally. To verify 3C, ask: **“Read your current constitution and tell me its statement count.”** The tool list should include `read_constitution` and `revise_constitution`. The count is account-specific; no personal constitution is included here.
+Start a new chat, select **@Yori**, and talk normally. Ask what Yori remembers from an earlier conversation, or open the Viewer to inspect your saved information.
 
-Yori's separate [Viewer](https://yori-prod-e70c6.web.app/viewer/) lets you explore your Cortex and Programs. Sign in with the same Yori account. A missing-constitution error needs account setup by the Yori operator; reinstalling the plugin will not create one.
+Yori's separate [Viewer](https://yori-prod-e70c6.web.app/viewer/) lets you explore your Cortex and Programs. Sign in with the same Yori account. If your account is not ready, contact support; reinstalling the plugin will not create an account.
 
 ## Downloads and privacy
 
