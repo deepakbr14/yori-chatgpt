@@ -2,7 +2,11 @@
 
 Yori is currently available as a private ChatGPT plugin.
 
-Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, download the latest Yori plugin from this GitHub repository and install it in ChatGPT. Connect the plugin using your Yori account.
+Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, download [Yori_Plugin_1.1.64.zip](https://github.com/deepakbr14/yori-chatgpt/releases/download/v1.1.64/Yori_Plugin_1.1.64.zip) and leave it zipped.
+
+In ChatGPT on the web, open **Plugins → Add ▾ → Upload plugin archive** and select the ZIP. On the Yori page, click **+ Connect** and sign in with your Yori account when prompted.
+
+Start a new chat, select **@Yori**, and send **hi**. A successful `activate_normal_cortex` call in the chat activity confirms access to your Cortex. First-time connection from an independent ChatGPT account is still being tested.
 
 ## Updating Yori
 

@@ -5,6 +5,8 @@ description: Use when the user wants Yori to find, inspect, create, revise, fork
 
 # Yori Programs
 
+Before the first visible reply on every Yori turn, including greetings, acknowledgments and emoji-only messages, require successful activation for this message. Use automatic pre-reply activation if provided by the host. Otherwise invoke the appropriate activation tool yourself first. Read the complete current 3C in original order before any response, including progress updates. Never reuse an earlier turn. If activation is unavailable, fails, or returns missing, incomplete or invalid 3C, explicitly report the failure and stop. Never answer without 3C. If the host requires a pre-tool notice, keep it procedural and neutral. Do not name a preferred option, file, finding, plan or next action until you have interpreted the activated context. Follow Yori Core for tool selection, learning and completion. On NORMAL turns, after activation and before any task action or substantive reply, apply Yori Core’s “Meeting the situation” guidance using the current 3C, relevant history and active concerns. Within the same turn, silently consider an open question of your own as described in Yori Core and report private_step_status at finish_turn. Do not repeat it or narrate it.
+
 Read [the authoritative Programs Contract](references/programs_contract.md) before making an architectural decision, publishing or revising a Program, declaring or running a typed action, or planning an authorized application conversion. Follow the Yori Core skill for the surrounding Cortex turn.
 
 Resolve a named Program with `resolve_program`, then inspect its canonical source and manifest with `read_program` before revision, forking, or action selection. Never guess a `program_id`.
