@@ -2,11 +2,15 @@
 
 Yori is currently available as a private ChatGPT plugin.
 
-Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, open the [latest Yori release](https://github.com/deepakbr14/yori-chatgpt/releases/latest). Under **Assets**, download the file that starts with **Yori_Plugin_** and leave it zipped.
+Request a Yori account through the [Yori website](https://yori-prod-e70c6.web.app/).
 
-In ChatGPT on the web, open **Plugins → Add ▾ → Upload plugin archive** and select the ZIP. On the Yori page, click **+ Connect** and sign in with your Yori account when prompted.
+**First-time setup on ChatGPT web:** The release ZIP contains five skills and references an existing Yori app. Importing it does not grant access to that app. In independent Free and paid account tests, the plugin page loaded but **Connect** showed “Couldn’t load plugin details.” The paid account never reached Yori sign-in. Reinstalling this ZIP is not a verified fix.
 
-Start a new chat, select **@Yori**, and send **hi**. A successful `activate_normal_cortex` call in the chat activity confirms access to your Cortex. First-time connection from an independent ChatGPT account is still being tested.
+If your ChatGPT account offers **Plugins → Add ▾ → Add custom MCP server**, you can test a direct connection. Enter **Yori** as the name, paste the server URL below, and select **OAuth**. Review the permissions and select **Create as a plugin**. Sign in with your Yori account when prompted.
+
+`https://yori-plugin-mcp-w55m4wy4oa-uc.a.run.app/mcp`
+
+Open the resulting entry, choose **Try in chat**, and send **hi**. A successful `activate_normal_cortex` call in chat activity verifies access to your Cortex. This creates a separate connection. The five packaged skills still need to be installed on that entry; complete first-time web setup remains unverified.
 
 ## Updating Yori
 
