@@ -4,17 +4,22 @@ Yori is currently available as a private ChatGPT plugin.
 
 Request a Yori account through the [Yori website](https://yori-prod-e70c6.web.app/).
 
-**First-time setup on ChatGPT web:** The release ZIP contains five skills and references an existing Yori app. Importing it does not grant access to that app. In independent Free and paid account tests, the plugin page loaded but **Connect** showed “Couldn’t load plugin details.” The paid account never reached Yori sign-in. Reinstalling this ZIP is not a verified fix.
+### Set up Yori on a new ChatGPT account (preview)
 
-If your ChatGPT account offers **Plugins → Add ▾ → Add custom MCP server**, you can test a direct connection. Enter **Yori** as the name, paste the server URL below, and select **OAuth**. Review the permissions and select **Create as a plugin**. Sign in with your Yori account when prompted.
+The standard release ZIP references the original Yori app. This setup tool prepares a **Yori Cortex** ZIP using the app from your own account. Browser ZIP generation has been tested; installation in an independent ChatGPT account is awaiting confirmation.
 
-`https://yori-plugin-mcp-w55m4wy4oa-uc.a.run.app/mcp`
+1. In ChatGPT on the web, open **Plugins → Add → Add custom MCP server**. Name it **Yori**. Beside **Connection**, select **Server URL** and enter `https://yori-plugin-mcp-w55m4wy4oa-uc.a.run.app/mcp`.
+2. Select **OAuth**, review the permissions, choose **Create as a plugin**, and sign in with your Yori credentials.
+3. Open the resulting **Yori** entry with **Apps 1** and **Try in chat**. Use the personal plugin’s ZIP download/export action to save this connection’s archive. The setup tool needs that export from the same ChatGPT account.
+4. Download [Yori Account Setup](https://github.com/deepakbr14/yori-chatgpt/releases/download/v1.1.64/Yori_Account_Setup.html) and open the HTML file in your browser. Choose the connection ZIP from step 3. Click **Prepare plugin**, then **Download Yori Cortex**. The file is processed locally.
+5. In ChatGPT, choose **Plugins → Add → Upload plugin archive**. Select the newly downloaded **Yori_Cortex_1.1.64.zip**, then click **Add plugin**.
+6. Open **Yori Cortex** and connect if prompted. Check that the entry lists the five Yori skills and your Yori app. Choose **Try in chat**, send **hi**, and check the chat activity for a successful `activate_normal_cortex` call.
 
-Open the resulting entry, choose **Try in chat**, and send **hi**. A successful `activate_normal_cortex` call in chat activity verifies access to your Cortex. This creates a separate connection. The five packaged skills still need to be installed on that entry; complete first-time web setup remains unverified.
+For an existing personalized installation, prepare future updates with the same connection export. The standard release ZIP contains the original app reference.
 
 ## Updating Yori
 
-If you already have Yori installed:
+For an existing installation linked to the original Yori app:
 
 1. Download the latest plugin ZIP from [the latest release](https://github.com/deepakbr14/yori-chatgpt/releases/latest). Do not unzip it.
 2. In ChatGPT, go to **Plugins → Personal → Yori**.
