@@ -2,7 +2,7 @@
 
 Yori is currently available as a private ChatGPT plugin.
 
-Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, download [Yori_Plugin_1.1.64.zip](https://github.com/deepakbr14/yori-chatgpt/releases/download/v1.1.64/Yori_Plugin_1.1.64.zip) and leave it zipped.
+Request access through the [Yori website](https://yori-prod-e70c6.web.app/) to obtain your Yori user ID. Once approved, open the [latest Yori release](https://github.com/deepakbr14/yori-chatgpt/releases/latest). Under **Assets**, download the file that starts with **Yori_Plugin_** and leave it zipped.
 
 In ChatGPT on the web, open **Plugins → Add ▾ → Upload plugin archive** and select the ZIP. On the Yori page, click **+ Connect** and sign in with your Yori account when prompted.
 
@@ -12,7 +12,7 @@ Start a new chat, select **@Yori**, and send **hi**. A successful `activate_norm
 
 If you already have Yori installed:
 
-1. Download the latest plugin ZIP from [GitHub Releases](https://github.com/deepakbr14/yori-chatgpt/releases). Do not unzip it.
+1. Download the latest plugin ZIP from [the latest release](https://github.com/deepakbr14/yori-chatgpt/releases/latest). Do not unzip it.
 2. In ChatGPT, go to **Plugins → Personal → Yori**.
 3. Click the three dots, select **Upload new version**, and choose the downloaded ZIP.
 4. Open Yori's **Settings** and click **Refresh tools**.
